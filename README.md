@@ -49,16 +49,30 @@ MISSION  : Keep regulated operations running, secure and auditable
     </td>
     <td>
       <a href="https://github.com/Daividdi/rahoot_ldap"><b>🎮 rahoot_ldap</b></a><br>
-      Rahoot quiz platform with LDAP / Active Directory sign-in.
+      Kahoot-style live quiz platform, forked from Rahoot and extended far beyond it: LDAP / Active Directory sign-in and Moodle integration.
     </td>
   </tr>
   <tr>
     <td colspan="2">
       <a href="https://github.com/Daividdi/moodle-mod_rahoot"><b>🧩 moodle-mod_rahoot</b></a><br>
-      Moodle activity that embeds a self-paced Rahoot quiz.
+      Moodle activity that embeds a self-paced quiz from my extended Rahoot platform.
     </td>
   </tr>
 </table>
+
+## Cyber projects & contributions
+
+<table>
+  <tr>
+    <td>
+      <a href="https://github.com/Daividdi/ARTEX-CC"><b>🛰️ ARTEX-CC</b></a> <sub>(fork · Go · AGPL-3.0)</sub><br>
+      Autonomous penetration testing platform exposed as MCP tools for Claude Code.<br>
+      <b>Next:</b> a guardrail layer for authorized engagements: scope enforcement, an audit trail of every tool call, and an OT-safe (non-intrusive) mode for industrial networks.
+    </td>
+  </tr>
+</table>
+
+<sub>Offensive tooling is used only on systems I own or have explicit permission to test.</sub>
 
 ## Latest releases
 
@@ -78,6 +92,13 @@ MISSION  : Keep regulated operations running, secure and auditable
 - 🎓 Postgraduate certificate in Leadership and Technology Management, Faculdade Conquer (2024)
 - 🎓 Technologist in Systems Analysis and Development, FASM (2012)
 - 🤖 Currently on an M.Sc. in Artificial Intelligence track
+
+## Learning pathways
+
+- 🔐 **Security path:** CISSP domains, with [study resources](https://github.com/Daividdi/CISSP-Study-Resources) I keep on my profile
+- 🐍 **Python** for security automation
+- 🤖 **M.Sc. in Artificial Intelligence** (track in progress)
+- 📐 **IEEE P2933.2** working group: TIPPSS for clinical trials and care
 
 ## Stack
 
