@@ -90,6 +90,11 @@ MISSION    : Keep regulated operations running, secure and auditable
 ## Latest releases
 
 <!-- RELEASES:START -->
+- [moodle-mod_pdfsecure](https://github.com/Daividdi/moodle-mod_pdfsecure) · last update 2026-11-24
+- [moodle-local_videoguard](https://github.com/Daividdi/moodle-local_videoguard) · last update 2026-08-10
+- [moodle-search_solrfile](https://github.com/Daividdi/moodle-search_solrfile) · last update 2026-08-17
+- [moodle-mod_rahoot](https://github.com/Daividdi/moodle-mod_rahoot) · last update 2026-09-28
+- [rahoot_ldap](https://github.com/Daividdi/rahoot_ldap) · last update 2026-12-10
 <!-- RELEASES:END -->
 
 ## In operations
