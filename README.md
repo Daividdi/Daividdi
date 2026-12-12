@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/daividdi/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1400&color=36BCF7&center=true&vCenter=true&width=620&lines=Head+of+IT+Infrastructure+%26+Cybersecurity+%7C+LATAM;IT%2FOT+security+for+regulated+manufacturing;IEEE+Senior+Member;Open-source+Moodle+security+plugins" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1400&color=36BCF7&center=true&vCenter=true&width=700&lines=Head+of+IT+Infrastructure+%26+Cybersecurity+%7C+LATAM;Observability+%C2%B7+DLP+%C2%B7+Identity+%C2%B7+IT%2FOT+security;IEEE+Senior+Member;Open-source+tools+for+secure+learning+and+collaboration" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -16,58 +16,71 @@
 
 ```text
 daividdi@infra:~$ whoami
-ROLE     : Head of IT Infrastructure & Cybersecurity, LATAM
-SECTOR   : Medical device manufacturing (IT + OT/ICS)
-FOCUS    : Security governance · identity · vulnerability management · Moodle
-EXPERIENCE: 20+ years
-MISSION  : Keep regulated operations running, secure and auditable
+ROLE       : Head of IT Infrastructure & Cybersecurity, LATAM
+SECTOR     : Medical device manufacturing (IT + OT/ICS)
+FOCUS      : Observability · DLP · identity · vulnerability management · IT/OT security
+BUILDS     : Open-source tools for learning platforms and corporate collaboration
+EXPERIENCE : 20+ years
+MISSION    : Keep regulated operations running, secure and auditable
 ```
 
 ## What I care about
 
+- **Systems you can see into.** Monitoring, alerting and service-level objectives so problems show up before users report them.
+- **Data protection that is honest about its limits.** Controls that make leaks attributable and hard, and documentation that says plainly what they cannot stop.
 - **Security that survives real operations.** Controls that work on a factory floor and in an audit, not only on a slide.
-- **Learning platforms that protect their content.** Watermarking, controlled video delivery and proper authentication.
 - **Sharing what works.** I publish the tools I build and take part in IEEE standards work.
 
-## What I've built
+## What I build
+
+### 🛡️ Data protection (DLP) for learning content
 
 <table>
   <tr>
     <td width="50%">
       <a href="https://github.com/Daividdi/moodle-mod_pdfsecure"><b>📄 moodle-mod_pdfsecure</b></a><br>
-      Serves course PDFs with a per-user watermark.
+      Serves course PDFs with a per-user watermark written into the file itself, so a leaked copy traces back to one account. The original upload is never served, and it fails closed if a PDF cannot be stamped.
     </td>
     <td width="50%">
       <a href="https://github.com/Daividdi/moodle-local_videoguard"><b>🎬 moodle-local_videoguard</b></a><br>
-      Serves interactive video uploads as HLS with per-user protection.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/Daividdi/moodle-search_solrfile"><b>🔎 moodle-search_solrfile</b></a><br>
-      Global search that shows the passage found inside attached files.
-    </td>
-    <td>
-      <a href="https://github.com/Daividdi/rahoot_ldap"><b>🎮 rahoot_ldap</b></a><br>
-      Kahoot-style live quiz platform, forked from Rahoot and extended far beyond it: LDAP / Active Directory sign-in and Moodle integration.
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <a href="https://github.com/Daividdi/moodle-mod_rahoot"><b>🧩 moodle-mod_rahoot</b></a><br>
-      Moodle activity that embeds a self-paced quiz from my extended Rahoot platform.
+      Serves interactive video as HLS with per-segment signed URLs validated by nginx, so a copied address is useless. Adds a drifting per-viewer stamp over the player.
     </td>
   </tr>
 </table>
 
-## Cyber projects & contributions
+### 🎮 Learning platform
 
 <table>
   <tr>
-    <td>
-      <a href="https://github.com/Daividdi/ARTEX-CC"><b>🛰️ ARTEX-CC</b></a> <sub>(fork · Go · AGPL-3.0)</sub><br>
-      Autonomous penetration testing platform exposed as MCP tools for Claude Code.<br>
-      <b>Next:</b> a guardrail layer for authorized engagements: scope enforcement, an audit trail of every tool call, and an OT-safe (non-intrusive) mode for industrial networks.
+    <td width="50%">
+      <a href="https://github.com/Daividdi/rahoot_ldap"><b>🕹️ Rahoot (extended fork)</b></a><br>
+      Kahoot-style live quiz platform, forked from Rahoot and extended far beyond it: 3D avatars (VRM, Three.js), Classic, Solo and Team vs Team modes, XP, levels and tier badges, weekly rankings, a manager analytics dashboard, SQLite history, LDAP / Active Directory sign-in and one-command Docker + nginx deploy.
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Daividdi/moodle-mod_rahoot"><b>🧩 moodle-mod_rahoot</b></a><br>
+      Graded Moodle activity that embeds a self-paced Rahoot quiz. The grade is the share of correct answers, results are matched to the Moodle user by directory account and synced into the gradebook every five minutes.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <a href="https://github.com/Daividdi/moodle-search_solrfile"><b>🔎 moodle-search_solrfile</b></a><br>
+      Global search that shows the passage found inside an attached file, instead of the activity description Moodle shows by default.
+    </td>
+  </tr>
+</table>
+
+### 🌐 Collaboration and cyber
+
+<table>
+  <tr>
+    <td width="50%">
+      <b>🛰️ HALO</b> <sub>(corporate social network · public fork planned)</sub><br>
+      Corporate social network built in-house. Link coming once a public version exists.
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Daividdi/ARTEX-CC"><b>🛠️ ARTEX-CC</b></a> <sub>(fork · Go · AGPL-3.0)</sub><br>
+      Autonomous pentest platform exposed as MCP tools for Claude Code.<br>
+      <b>Next:</b> a guardrail layer for authorized engagements: scope enforcement, an audit trail of every tool call and an OT-safe mode.
     </td>
   </tr>
 </table>
@@ -77,38 +90,41 @@ MISSION  : Keep regulated operations running, secure and auditable
 ## Latest releases
 
 <!-- RELEASES:START -->
-- [moodle-mod_pdfsecure](https://github.com/Daividdi/moodle-mod_pdfsecure) · last update 2026-11-24
-- [moodle-local_videoguard](https://github.com/Daividdi/moodle-local_videoguard) · last update 2026-08-10
-- [moodle-search_solrfile](https://github.com/Daividdi/moodle-search_solrfile) · last update 2026-08-17
-- [moodle-mod_rahoot](https://github.com/Daividdi/moodle-mod_rahoot) · last update 2026-09-28
-- [rahoot_ldap](https://github.com/Daividdi/rahoot_ldap) · last update 2026-12-10
 <!-- RELEASES:END -->
+
+## In operations
+
+- 📈 **Observability:** monitoring and alerting with Zabbix, and service-level objectives and SRE practices for cloud workloads
+- 🖥️ **Infrastructure:** virtualization capacity planning on Proxmox, patch management with WSUS, network expansion between buildings over fiber
+- 🔐 **Identity and endpoints:** Microsoft 365, Entra ID, Intune and Defender, plus firewall and endpoint protection
+- 🏭 **OT/ICS:** security governance for the factory floor in a regulated medical device plant
+- 🎓 **Platforms:** Moodle operation and deployment, with the plugins above running in production
 
 ## Career milestones
 
 - 🏭 **Head of IT Infrastructure & Cybersecurity, LATAM** at a global medical device manufacturer (current)
 - 🛡️ Responsible for security of the factory and planning center, and Brazil's regional security contact in the global security network
-- 🎖️ **IEEE Senior Member**, South Brazil Section · IEEE P2933.2 working group
+- 🎖️ **IEEE Senior Member**, South Brazil Section · active member of the **IEEE P2933.2** working group (TIPPSS for clinical trials and care)
+- 🎓 **M.Sc. in Artificial Intelligence**, Woolf University (enrolled Dec 2026)
 - 🎓 Postgraduate certificate in Leadership and Technology Management, Faculdade Conquer (2024)
 - 🎓 Technologist in Systems Analysis and Development, FASM (2012)
-- 🤖 Currently on an M.Sc. in Artificial Intelligence track
 
 ## Learning pathways
 
 - 🔐 **Security path:** CISSP domains, with [study resources](https://github.com/Daividdi/CISSP-Study-Resources) I keep on my profile
-- 🐍 **Python** for security automation
-- 🤖 **M.Sc. in Artificial Intelligence** (track in progress)
-- 📐 **IEEE P2933.2** working group: TIPPSS for clinical trials and care
+- 🐍 **Python** for security and operations automation
+- 🤖 **Artificial Intelligence:** M.Sc. at Woolf University
+- 📐 **Standards:** IEEE P2933.2, TIPPSS for clinical trials and care
 
 ## Stack
 
-<img src="https://skillicons.dev/icons?i=linux,windows,azure,kubernetes,docker,proxmox,grafana,php,python,powershell,bash,git&perline=12" alt="Tech stack"/>
+<img src="https://skillicons.dev/icons?i=linux,windows,azure,docker,kubernetes,nginx,php,python,ts,nodejs,nextjs,sqlite,threejs,powershell,bash,git&perline=16" alt="Tech stack"/>
 
-<sub>Also: Microsoft 365 · Entra ID · Intune · Defender · Zabbix · WSUS · Moodle · Solr</sub>
+<sub>Also: Zabbix · Proxmox · WSUS · Microsoft 365 · Entra ID · Intune · Defender · Moodle · Solr · HLS · ffmpeg</sub>
 
 ## Open to
 
-Moodle security, IT/OT security for regulated manufacturing, and Kubernetes / cloud collaboration. Portuguese and English.
+Observability and SRE, data protection for learning platforms, IT/OT security for regulated manufacturing, and Kubernetes / cloud collaboration. Portuguese and English.
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=90&section=footer" alt=""/>
