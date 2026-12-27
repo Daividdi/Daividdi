@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <b>Healthcare Cybersecurity Architect</b> · IEEE Senior Member · M.Sc. candidate in Artificial Intelligence
+  <b>Infrastructure, cybersecurity and AI</b> · IEEE Senior Member · MSc studies in Artificial Intelligence
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/daividdi/">LinkedIn</a>
+  <a href="https://dmorais.net">dmorais.net</a> · <a href="https://www.linkedin.com/in/daividdi/">LinkedIn</a>
 </p>
 
 I design and operate security for healthcare and regulated medical-device environments: identity, data protection, infrastructure, and the boundary between IT and operational technology. My current work is defensive AI for clinical settings, including de-identification, prompt-injection controls, and governance that keeps a clinician in the loop.
@@ -17,7 +17,7 @@ I design and operate security for healthcare and regulated medical-device enviro
 - **Healthcare cybersecurity architecture.** Controls that protect clinical and operational systems and still hold up in an audit.
 - **Defensive AI and clinical AI governance.** Guardrails for models that touch clinical text: remove identifiers before a model sees them, detect instruction smuggling, and require human review.
 - **Enterprise infrastructure security.** Observability, identity, endpoint protection, and segmentation for environments that cannot stop.
-- **Standards.** IEEE Senior Member, South Brazil Section, and a member of the IEEE P2933.2 working group on TIPPSS for clinical trials and care.
+- **Standards.** IEEE Senior Member, South Brazil Section, and taking part as an individual in the IEEE P2933.2 working group on TIPPSS for clinical trials and care.
 
 ## Selected work
 
