@@ -27,6 +27,7 @@ I design and operate security for healthcare and regulated medical-device enviro
 | --- | --- |
 | [clinical-ai-guardrails-mcp](https://github.com/Daividdi/clinical-ai-guardrails-mcp) | MCP server and library that de-identifies clinical notes and DICOM metadata (HIPAA Safe Harbor and LGPD identifiers, including CPF and CNS), checks for prompt injection and attempts to bypass clinician review, and writes a privacy-preserving audit record. Synthetic data only. |
 | [soc-firewall-log-health-parser](https://github.com/Daividdi/soc-firewall-log-health-parser) | SecOps toolkit that checks whether firewall telemetry is actually arriving: detects silent log drops, blind spots after firmware upgrades or configuration changes, distributed IPsec/SSL-VPN scanner bursts, single-source brute force, high-severity IPS, malware and botnet events, and expiring security licenses. Outputs a Markdown brief and JSON for SIEM/SOAR. Synthetic data only. |
+| [healthcare-ai-governance-kit](https://github.com/Daividdi/healthcare-ai-governance-kit) | Executable governance kit and release-gate validator for clinical AI systems. Scores a system manifest against 14 controls aligned with NIST AI RMF, ISO/IEC 42001, HIPAA, and LGPD, and returns go, conditional, or no-go, with hard blockers for missing clinician sign-off, PHI de-identification, audit trail, or kill-switch on high and critical-clinical systems. Includes system card, risk matrix, clinician review, and incident response templates. Synthetic data only. |
 
 ### Data protection for learning content
 
