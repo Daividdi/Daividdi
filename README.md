@@ -28,6 +28,7 @@ I design and operate security for healthcare and regulated medical-device enviro
 | [clinical-ai-guardrails-mcp](https://github.com/Daividdi/clinical-ai-guardrails-mcp) | MCP server and library that de-identifies clinical notes and DICOM metadata (HIPAA Safe Harbor and LGPD identifiers, including CPF and CNS), checks for prompt injection and attempts to bypass clinician review, and writes a privacy-preserving audit record. Synthetic data only. |
 | [soc-firewall-log-health-parser](https://github.com/Daividdi/soc-firewall-log-health-parser) | SecOps toolkit that checks whether firewall telemetry is actually arriving: detects silent log drops, blind spots after firmware upgrades or configuration changes, distributed IPsec/SSL-VPN scanner bursts, single-source brute force, high-severity IPS, malware and botnet events, and expiring security licenses. Outputs a Markdown brief and JSON for SIEM/SOAR. Synthetic data only. |
 | [healthcare-ai-governance-kit](https://github.com/Daividdi/healthcare-ai-governance-kit) | Executable governance kit and release-gate validator for clinical AI systems. Scores a system manifest against 14 controls aligned with NIST AI RMF, ISO/IEC 42001, HIPAA, and LGPD, and returns go, conditional, or no-go, with hard blockers for missing clinician sign-off, PHI de-identification, audit trail, or kill-switch on high and critical-clinical systems. Includes system card, risk matrix, clinician review, and incident response templates. Synthetic data only. |
+| [dicom-security-anonymizer](https://github.com/Daividdi/dicom-security-anonymizer) | DICOM security and privacy toolkit. Audits medical imaging files for preamble polyglots (CVE-2019-11687), PHI/PII in headers (HIPAA Safe Harbor, LGPD, DICOM PS3.15), private tags, and burned-in annotation risk, then sanitizes them deterministically: preamble zeroed, private tags removed, UIDs remapped, dates shifted, with a SHA-256 chain-of-custody receipt. Synthetic data only. |
 
 ### Data protection for learning content
 
@@ -56,6 +57,7 @@ Public demos and evaluation data for the clinical AI guardrails work. Synthetic 
 | [Clinical AI Guardrails & Governance Demo](https://huggingface.co/spaces/Daividdi/clinical-ai-guardrails-demo) | Interactive Space with live HIPAA/LGPD de-identification, a prompt-injection guard, and a NIST AI RMF / ISO 42001 gate evaluator. |
 | [clinical-ai-guardrails-eval](https://huggingface.co/datasets/Daividdi/clinical-ai-guardrails-eval) | Evaluation dataset of 130 synthetic English and Portuguese (Brazil) test cases for clinical PHI redaction, prompt injection, and governance readiness. |
 | [Healthcare AI Security, Guardrails & Governance](https://huggingface.co/collections/Daividdi/healthcare-ai-security-guardrails-and-governance) | Curated collection of the demo, the dataset, and related public models and datasets. |
+| [DICOM Security & Anonymizer Demo](https://huggingface.co/spaces/Daividdi/dicom-security-anonymizer-demo) | Interactive Space that audits synthetic DICOM files for preamble polyglots, PHI/PII, private tags, and burned-in annotation risk, then sanitizes them and re-audits the result. |
 
 ## Background
 
