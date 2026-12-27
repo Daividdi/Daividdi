@@ -46,6 +46,17 @@ These are real projects. They sit in their own category so they do not define th
 | [rahoot_ldap](https://github.com/Daividdi/rahoot_ldap) | Self-hosted live quiz platform, extended from Rahoot with 3D avatars, game modes, rankings, a manager dashboard, LDAP / Active Directory sign-in, and Docker deploy. |
 | [moodle-mod_rahoot](https://github.com/Daividdi/moodle-mod_rahoot) | Moodle activity that embeds a self-paced quiz and syncs the result into the gradebook. |
 
+## Hugging Face
+
+Public demos and evaluation data for the clinical AI guardrails work. Synthetic data only.
+
+| Resource | What it is |
+| --- | --- |
+| [Profile](https://huggingface.co/Daividdi) | Hugging Face profile for this work. |
+| [Clinical AI Guardrails & Governance Demo](https://huggingface.co/spaces/Daividdi/clinical-ai-guardrails-demo) | Interactive Space with live HIPAA/LGPD de-identification, a prompt-injection guard, and a NIST AI RMF / ISO 42001 gate evaluator. |
+| [clinical-ai-guardrails-eval](https://huggingface.co/datasets/Daividdi/clinical-ai-guardrails-eval) | Evaluation dataset of 130 synthetic English and Portuguese (Brazil) test cases for clinical PHI redaction, prompt injection, and governance readiness. |
+| [Healthcare AI Security, Guardrails & Governance](https://huggingface.co/collections/Daividdi/healthcare-ai-security-guardrails-and-governance) | Curated collection of the demo, the dataset, and related public models and datasets. |
+
 ## Background
 
 - Head of IT Infrastructure and Cybersecurity, LATAM, in medical-device manufacturing. About 20 years in infrastructure and cybersecurity.
